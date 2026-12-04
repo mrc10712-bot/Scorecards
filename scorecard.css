@@ -1,0 +1,28 @@
+body {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+  color: #243746;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #999;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background: #f0f4f8;
+}
+
+input {
+  box-sizing: border-box;
+  width: 95%;
+  padding: 7px;
+}
